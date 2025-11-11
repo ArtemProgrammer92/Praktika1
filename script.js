@@ -1,7 +1,5 @@
 let numbersOfFilms = prompt("Скільки фільмів ви уже переглянули?");
 
-console.log(numbersOfFilms);
-
 let personalMovieDB = {
   count: numbersOfFilms,
   movies: {},
